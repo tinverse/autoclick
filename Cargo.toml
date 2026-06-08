@@ -1,0 +1,16 @@
+[package]
+name = "dwell-autoclick"
+version = "0.1.0"
+edition = "2024"
+description = "Dependency-free dwell autoclicker that clicks once after the mouse stops moving"
+readme = "README.md"
+repository = "https://github.com/tinverse/autoclick"
+license = "MIT OR Apache-2.0"
+keywords = ["autoclick", "accessibility", "dwell", "mouse", "wayland"]
+categories = ["command-line-utilities", "accessibility"]
+
+[dependencies]
+
+[[bin]]
+name = "autoclick"
+path = "src/main.rs"
